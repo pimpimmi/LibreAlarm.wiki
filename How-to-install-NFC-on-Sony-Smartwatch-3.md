@@ -34,11 +34,17 @@ Start by downloading all the files from https://drive.google.com/folderview?id=0
 Restart watch to fastboot. Write "adb reboot bootloader". Wait until it says "Running Fastboot"
 
 Write:
+
 fastboot oem unlock
+
 fastboot oem unlock (Yes, twice)
+
 fastboot format cache
+
 fastboot format userdata
+
 fastboot flash recovery SWR50.img (that's one of the files you downloaded)
+
 fastboot boot twrpnew.img
 
 The phone will now reboot and you should see a menu on the watch. If it's stuck in boot sequence, goto ERR1 and then try "fastboot boot twrp.img".
@@ -66,9 +72,13 @@ Do "adb reboot bootloader"
 Now it should say "Running Fastboot".
 
 Write:
+
 fastboot oem unlock
+
 fastboot oem unlock (Yes, twice)
+
 fastboot boot twrpnew.img
+
 adb push tetra_nfc_LCA43_0.2.zip /sdcard/
 
 On the watch you should see a menu. Press "Install" and locate the file under sdcard. Install it, then reboot.
@@ -78,7 +88,9 @@ If it boots, congratulations! Your watch now supports NFC!
 If it doesn't work, try to factory reset: First goto ERR1, after that write:
 
 fastboot erase userdata
+
 fastboot erase cache
+
 fastboot reboot
 
 If it still doesn't work, goto retry. Do step 4, 5, 6 again.
@@ -87,8 +99,13 @@ If it still doesn't work, goto retry. Do step 4, 5, 6 again.
 If you can't get to fastboot by running "adb reboot bootloader", do this:
 
 1, Hold power button until watch turns off.
+
 2, Unplug watch from computer.
+
 3, Hold power button until a blue screen appear. DO NOT INSERT USB! (Yes, I know it tells you to)
+
 4, Double press power button. Now the screen should say "Fastboot" with a black background.
+
 5, Double press power button again. The screen should say "Running Fastboot" with a white background.
+
 6, Plug it back to the computer
