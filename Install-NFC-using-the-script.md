@@ -2,7 +2,7 @@
 
 Prerequisites:
 - Windows (Verified working on Windows 7, not sure if it works on Windows 8 or 10)
-- SmartWatch 3 with Build number LCA43 (You find this on the watch under "Settings -> About")
+- Smartwatch 3 with Build number LCA43 (You find this on the watch under "Settings -> About")
 
 1, On the watch, do the following:
 - Go to "Settings -> About" and click on "Build number" 10 times until it says "You are now a developer"
