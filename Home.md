@@ -2,13 +2,16 @@ Welcome to the LibreAlarm wiki!
 
 # What is Freestyle Libre Alarm?
 The purpose of Freestyle Libre Alarm is to provide an alarm when blood glucose is too low or high.
-The Libre sensor does record blood glucose values. But, it does not actively let you know if your bg is low or high. You only learn this when you scan with the reader. This is typically at intervals of several hours. This may be too late, for example-
-	A low blood glucose may occur during the night. Nobody can scan while they are asleep.
-	A child can forget to scan when they are busy playing.
+
+The Libre sensor does record blood glucose values. But, it does not actively let you know if your blood glucose is low or high. You only learn this when you scan with the reader. This is typically at intervals of several hours. This may be too late, for example-
+* A low blood glucose may occur during the night. Nobody can scan while they are asleep.
+* A child can forget to scan when they are busy playing.
+
 The goal of Freestyle Libre Alarm is to let you know immediately.
 
 # How does it work ?
 A SmartWatch reads the blood glucose values from the sensor. When values are outside the desired range, an alarm sounds.
+
 The watch is controlled by an Android phone. Note that the system does keep working when the phone is not present. That is-  SmartWatch keeps reading (and can sound an alarm it needed)  while the phone is switched off, or at some distance.
 You can read blood glucose values on the phone.  If you wish, the data can be sent to NightScout.
 
