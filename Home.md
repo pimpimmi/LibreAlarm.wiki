@@ -31,7 +31,7 @@ The Watch must set on top of the sensor https://plus.google.com/+MathiasNoack1/p
 It's good to have some tape or something over the display to prevent touching. Also make sure the watch doesn't move around.
 
 To improve battery life, 
-See https://plus.google.com/+Bj%C3%B8rnIngeVikhammermoBerg/posts/fVeKzqZuKXK
+See [forum post](https://plus.google.com/+Bj%C3%B8rnIngeVikhammermoBerg/posts/fVeKzqZuKXK)
 
 ## Known issues
-(true?) Does not like the phone allowing ‘screen rotation’  (Andrew Dennis comment on Google+ forum  https://plus.google.com/107848649904889751205/posts/KrBqfVmPacm   )
+(true?) Does not like the phone allowing ‘screen rotation’ [forum post](https://plus.google.com/107848649904889751205/posts/KrBqfVmPacm)
