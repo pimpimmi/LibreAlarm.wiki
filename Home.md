@@ -1,4 +1,4 @@
-Welcome to the LibreAlarm wiki!
+
 
 ## What is Freestyle Libre Alarm?
 The purpose of Freestyle Libre Alarm is to provide an alarm when blood glucose is too low or high.
@@ -26,7 +26,7 @@ You can read blood glucose values on the phone.  If you wish, the data can be se
 
 ### More technical points
 Watch should have ‘Cinema mode’ ON and ‘notifications’ OFF.
-The Watch must set on top of the sensor https://plus.google.com/+MathiasNoack1/posts/Ac3mhWXLzDF
+The Watch must set on top of the sensor [forum post](https://plus.google.com/+MathiasNoack1/posts/Ac3mhWXLzDF)
 
 It's good to have some tape or something over the display to prevent touching. Also make sure the watch doesn't move around.
 
