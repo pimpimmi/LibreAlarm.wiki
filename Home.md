@@ -1,6 +1,6 @@
 Welcome to the LibreAlarm wiki!
 
-# What is Freestyle Libre Alarm?
+## What is Freestyle Libre Alarm?
 The purpose of Freestyle Libre Alarm is to provide an alarm when blood glucose is too low or high.
 
 The Libre sensor does record blood glucose values. But, it does not actively let you know if your blood glucose is low or high. You only learn this when you scan with the reader. This is typically at intervals of several hours. This may be too late, for example-
@@ -9,18 +9,18 @@ The Libre sensor does record blood glucose values. But, it does not actively let
 
 The goal of Freestyle Libre Alarm is to let you know immediately.
 
-# How does it work ?
+## How does it work ?
 A SmartWatch reads the blood glucose values from the sensor. When values are outside the desired range, an alarm sounds.
 
 The watch is controlled by an Android phone. Note that the system does keep working when the phone is not present. That is-  SmartWatch keeps reading (and can sound an alarm it needed)  while the phone is switched off, or at some distance.
 You can read blood glucose values on the phone.  If you wish, the data can be sent to NightScout.
 
-# How to set it up ?
+## How to set it up ?
 1, Get a Sony Smartwatch 3 2, Enable NFC (http://forum.xda-developers.com/smartwatch-3/orig-development/sony-smartwatch-3-nfc-support-package-t3219713) 
 3, Become a beta tester: (https://play.google.com/apps/testing/com.pimpimmobile.librealarm) 
 4, Use Play Google on your phone and search for "Libre Alarm"
 
-# More technical points
+### More technical points
 Watch should have ‘Cinema mode’ ON and ‘notifications’ OFF.
 The Watch must set on top of the sensor https://plus.google.com/+MathiasNoack1/posts/Ac3mhWXLzDF
 
@@ -29,5 +29,5 @@ It's good to have some tape or something over the display to prevent touching. A
 To improve battery life, 
 See https://plus.google.com/+Bj%C3%B8rnIngeVikhammermoBerg/posts/fVeKzqZuKXK
 
-# Known issues
+## Known issues
 (true?) Does not like the phone allowing ‘screen rotation’  (Andrew Dennis comment on Google+ forum  https://plus.google.com/107848649904889751205/posts/KrBqfVmPacm   )
