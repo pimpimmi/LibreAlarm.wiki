@@ -16,8 +16,12 @@ The watch is controlled by an Android phone. Note that the system does keep work
 You can read blood glucose values on the phone.  If you wish, the data can be sent to NightScout.
 
 ## How to set it up ?
-1, Get a Sony Smartwatch 3 2, Enable NFC (http://forum.xda-developers.com/smartwatch-3/orig-development/sony-smartwatch-3-nfc-support-package-t3219713) 
-3, Become a beta tester: (https://play.google.com/apps/testing/com.pimpimmobile.librealarm) 
+1, Get a Sony Smartwatch 3 
+
+2, Enable NFC: [instructions](http://forum.xda-developers.com/smartwatch-3/orig-development/sony-smartwatch-3-nfc-support-package-t3219713) 
+
+3, Become a beta tester:  [instructions](https://play.google.com/apps/testing/com.pimpimmobile.librealarm) 
+
 4, Use Play Google on your phone and search for "Libre Alarm"
 
 ### More technical points
