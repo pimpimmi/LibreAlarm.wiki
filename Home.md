@@ -9,6 +9,8 @@ The Libre sensor does record blood glucose values. But, it does not actively let
 
 The goal of Freestyle Libre Alarm is to let you know immediately.
 
+See [Libre Alarm Community Forum](https://plus.google.com/communities/118306966582165178782)
+
 ## How does it work ?
 A SmartWatch reads the blood glucose values from the sensor. When values are outside the desired range, an alarm sounds.
 
