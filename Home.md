@@ -38,3 +38,5 @@ See [forum post](https://plus.google.com/+Bj%C3%B8rnIngeVikhammermoBerg/posts/fV
 
 ## Known issues
 (true?) Does not like the phone allowing ‘screen rotation’ [forum post](https://plus.google.com/107848649904889751205/posts/KrBqfVmPacm)
+
+If LibreAlarm keeps loosing the connection to the smartwatch, check [this](https://github.com/pimpimmi/LibreAlarm/wiki/Not-Connected-Problem) out.
