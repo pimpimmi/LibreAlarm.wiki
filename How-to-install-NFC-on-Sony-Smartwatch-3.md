@@ -7,22 +7,22 @@ This is a guide to install NFC on your Sony Smartwatch 3. If anything goes wrong
 
 
 
-## 1, Install ADB (and Fastboot) on your computer
+## 1. Install ADB (and Fastboot) on your computer
 
 There are several guides how to do this, here is one:
-[0](0)
+
 * [ADB Software - Easy Install for Windows](http://adbdriver.com/downloads/)
-* [Guide][http://9to5google.com/2014/12/02/how-to-install-adb-tools-windows-mac-linux/)
+* [Guide](http://9to5google.com/2014/12/02/how-to-install-adb-tools-windows-mac-linux/)
 
 If this link doesn't work, just Google it.
 
-## 2, Enable developer mode on your watch
+## 2. Enable developer mode on your watch
 
 On the watch goto "Settings -> About" and click on "Build number" until it says "You are now a developer".
 
 Goto "Settings -> Developer options -> ADB debugging" and enable.
 
-## 3, Check watch build number
+## 3. Check watch build number
 
 On the watch goto "Settings -> About". Scroll down until you see "Build number". It will say something like LWX48F.
 
@@ -32,35 +32,50 @@ If it starts with "M". Your version is too new and needs to be downgraded. Goto 
 
 If it starts with "L". Your version is too old and needs to be upgraded. Goto section 5.
 
-## 4, Downgrade your version
+## 4. Downgrade your version
 
 This guide is based on http://forum.xda-developers.com/smartwatch-3/orig-development/tut-how-to-fix-swr50-fastboot-t3258918
 
 Start by downloading all the files from https://drive.google.com/folderview?id=0B14BmzmcIZ4cVDBjRnliUDVXU1k&usp=drive_web
 
-Restart watch to fastboot. Write "adb reboot bootloader". Wait until it says "Running Fastboot"
+Open an console / terminal / cmd and navigate to your adb Installation.
+Ensure SWR50.img & twrpnew.img are copied into this specific folder.
 
-Write:
+Reboot into fastboot
 
-Ensure SWR50.img & twrpnew.img are copied into C:\adb
+* `adb reboot bootloader` (Wait until the watch says "Running Fastboot")
 
-`fastboot oem unlock`
+* `fastboot devices`
 
-`fastboot oem unlock` (Yes, twice)
+If the list is empty, you have to install the fastboot drivers first:
 
-`fastboot format cache`
+* Open the device Manager
 
-`fastboot format userdata`
+* Right click on "tetra" -> "Update Driver"
 
-`fastboot flash recovery SWR50.img` (that's one of the files you downloaded)
+* "Search the computer for driver software" -> "Select from a list of available drivers on my computer"
 
-`fastboot boot twrpnew.img`
+* Select "Android Bootloader Interface" and confirm all dialogs
+
+Write into your cmd:
+
+* `fastboot oem unlock`
+
+* `fastboot oem unlock` (Yes, twice)
+
+* `fastboot format cache`
+
+* `fastboot format userdata`
+
+* `fastboot flash recovery SWR50.img`
+
+* `fastboot boot twrpnew.img`
 
 The phone will now reboot and you should see a menu on the watch. If it's stuck in boot sequence, goto ERR1 and then try "fastboot boot twrp.img".
 
-`adb push SWR50.zip /sdcard/`
+* `adb push SWR50.zip /sdcard/`
 
-Press "Install" on the watch. Goto folder sdcard,  press SWR50.zip and install.
+Press "Install" on the watch. Press SWR50.zip and install.
 
 After installation, press back. Goto "Wipe" and slide to factory reset.
 
@@ -76,22 +91,18 @@ Install system updates until it says LCA43 under "Settings -> About -> Build num
 
 Download file tetra_nfc_LCA43_0.2.zip from http://forum.xda-developers.com/smartwatch-3/orig-development/sony-smartwatch-3-nfc-support-package-t3219713
 
-Do "adb reboot bootloader"
-
-Now it should say "Running Fastboot".
+Do "adb reboot bootloader" and wait until the watch states "Running Fastboot".
 
 Write:
 
-`fastboot oem unlock`
+* `fastboot oem unlock`
 
-`fastboot oem unlock`
-
-`fastboot oem unlock` 
+* `fastboot oem unlock` 
 _(yes, twice)_
 
-`fastboot boot twrpnew.img`
+* `fastboot boot twrpnew.img`
 
-`adb push tetra_nfc_LCA43_0.2.zip /sdcard/`
+* `adb push tetra_nfc_LCA43_0.2.zip /sdcard/`
 
 On the watch you should see a menu. Press "Install" and locate the file under sdcard. Install it, then reboot.
 
@@ -99,11 +110,11 @@ If it boots, congratulations! Your watch now supports NFC!
 
 If it doesn't work, try to factory reset: First goto ERR1, after that write:
 
-`fastboot erase userdata`
+* `fastboot erase userdata`
 
-`fastboot erase cache`
+* `fastboot erase cache`
 
-`fastboot reboot`
+* `fastboot reboot`
 
 If it still doesn't work, goto retry. Do step 4, 5, 6 again.
 
